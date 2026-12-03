@@ -1,0 +1,9 @@
+﻿  main.cpp
+Release\payload0.obj : warning LNK4042: object specified more than once; extras ignored
+Release\payload2.obj : warning LNK4042: object specified more than once; extras ignored
+  Generating code
+  1 of 143 functions ( 0.7%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  valkyrium.vcxproj -> C:\Users\acer\source\repos\valkyrium\Release\valkyrium.exe
