@@ -1,5 +1,11 @@
-the malware file with 2 source codes (made by zmkadom with ai)
-requirements: windows 7 , 8 and up
+# Malware
 
-license:
-this malware licensed under (MIT)[LICENSE]
+The malware file with 2 source codes (made by zmkadom with ai).
+
+## Requirements
+
+- Windows 7, 8 and up
+
+## License
+
+This malware is licensed under [MIT](LICENSE).
